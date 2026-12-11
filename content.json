@@ -1,0 +1,230 @@
+{
+  "brand": {
+    "name_ar": "الخديوي للمقاولات والتوريدات العمومية",
+    "name_en": "AL-KHEDIVI General Supplies & Contracting",
+    "short_ar": "الخديوي",
+    "short_en": "AL-KHEDIVI",
+    "tagline_ar": "مقاولات وتوريدات عمومية",
+    "tagline_en": "General Supplies & Contracting",
+    "phone": "+20109888170",
+    "phone_display": "+20 109 888 170",
+    "whatsapp": "20109888170",
+    "address_ar": "شارع سعد زغلول، بجوار مسجد عمرو بن العاص، مرسي مطروح",
+    "address_en": "Saad Zaghloul Street, next to Amr Ibn Al-Aas Mosque, Marsa Matruh, Egypt",
+    "city_ar": "مرسي مطروح",
+    "city_en": "Marsa Matruh",
+    "cr": "23719",
+    "tax": "916-415-774",
+    "activity_ar": "تشييد المباني",
+    "activity_en": "Building construction",
+    "activity_code": "4100",
+    "legal_form_ar": "شركة توصية بسيطة",
+    "legal_form_en": "Simple limited partnership (Tawsiya Basita)",
+    "map_embed": "https://maps.google.com/maps?q=Saad%20Zaghloul%20Street%2C%20Marsa%20Matruh%2C%20Egypt&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "wa_message_ar": "السلام عليكم، أنا مهتم بخدمات الخديوي للمقاولات والتوريدات العمومية. ممكن تفاصيل أكتر؟",
+    "wa_message_en": "Hello, I am interested in AL-KHEDIVI General Supplies & Contracting services. Could you share more details?"
+  },
+  "ui": {
+    "nav_home": { "ar": "الرئيسية", "en": "Home" },
+    "nav_services": { "ar": "خدماتنا", "en": "Services" },
+    "nav_projects": { "ar": "مشاريعنا", "en": "Projects" },
+    "nav_about": { "ar": "عن الشركة", "en": "About" },
+    "nav_contact": { "ar": "تواصل معنا", "en": "Contact" },
+    "cta_quote": { "ar": "اطلب عرض سعر", "en": "Request a quote" },
+    "cta_whatsapp": { "ar": "تواصل على واتساب", "en": "Chat on WhatsApp" },
+    "cta_call": { "ar": "اتصل بنا", "en": "Call us" },
+    "cta_services": { "ar": "شوف خدماتنا", "en": "See our services" },
+    "lang_btn": { "ar": "EN", "en": "عربي" },
+    "lang_label": { "ar": "English", "en": "العربية" },
+    "menu": { "ar": "القائمة", "en": "Menu" },
+    "close": { "ar": "إغلاق", "en": "Close" },
+    "cr_short": { "ar": "س.ت", "en": "CR" },
+    "rights": { "ar": "جميع الحقوق محفوظة", "en": "All rights reserved" },
+    "quick_links": { "ar": "روابط سريعة", "en": "Quick links" },
+    "contact_us": { "ar": "بيانات التواصل", "en": "Contact" },
+    "legal": { "ar": "بيانات قانونية", "en": "Legal" },
+    "home_link": { "ar": "الرئيسية", "en": "Home" }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": { "ar": "مقاولات وتوريدات عمومية · مرسي مطروح", "en": "Contracting & general supplies · Marsa Matruh" },
+      "h1": { "ar": "نبني ونورّد بمعايير واضحة، من عرض السعر حتى التسليم", "en": "We build and supply to clear standards, from quotation to handover" },
+      "lead": { "ar": "الخديوي للمقاولات والتوريدات العمومية شركة تعمل في تنفيذ أعمال تشييد المباني وتوريد المواد والمستلزمات للمشروعات، من مرسي مطروح.", "en": "AL-KHEDIVI General Supplies & Contracting carries out building construction and supplies materials and consumables to projects, from Marsa Matruh." },
+      "fact1_l": { "ar": "السجل التجاري", "en": "Commercial register" },
+      "fact1_v": { "ar": "23719", "en": "23719" },
+      "fact2_l": { "ar": "البطاقة الضريبية", "en": "Tax registration" },
+      "fact2_v": { "ar": "916-415-774", "en": "916-415-774" },
+      "fact3_l": { "ar": "مقر الشركة", "en": "Based in" },
+      "fact3_v": { "ar": "مرسي مطروح", "en": "Marsa Matruh" }
+    },
+    "services": {
+      "label": { "ar": "خدماتنا", "en": "What we do" },
+      "h2": { "ar": "خدمتان أساسيتان، وتفاصيل كثيرة تحتهما", "en": "Two core services, and the detail behind them" },
+      "lead": { "ar": "نتولى تنفيذ الأعمال، ونوفّر المواد والمستلزمات التي تحتاجها الأعمال.", "en": "We execute the work, and we supply the materials and consumables that work needs." },
+      "c1_t": { "ar": "تشييد المباني", "en": "Building construction" },
+      "c1_d": { "ar": "تنفيذ أعمال المباني من بداية الموقع حتى التسليم: أعمال خرسانية ومباني ولياسة، وفق المخططات والمواصفات المتفق عليها.", "en": "Building works from site start to handover: concrete, masonry and plastering, to the agreed drawings and specifications." },
+      "c2_t": { "ar": "التوريدات العمومية", "en": "General supplies" },
+      "c2_d": { "ar": "توريد مواد البناء والمستلزمات للمشروعات بكميات ومواعيد متفق عليها، مع مراجعة المواصفات عند التسليم.", "en": "Building materials and project supplies in agreed quantities and delivery dates, with specifications checked on receipt." },
+      "c3_t": { "ar": "الأعمال الكهروميكانيكية", "en": "Electromechanical works" },
+      "c3_d": { "ar": "توريد وتركيب أعمال السباكة والكهرباء والصرف، بما يتوافق مع متطلبات المشروع ومراحل التنفيذ.", "en": "Supply and installation of plumbing, drainage and electrical works, matched to the project requirements and sequence." },
+      "c4_t": { "ar": "التشطيبات والمستهلكات", "en": "Finishing & consumables" },
+      "c4_d": { "ar": "أعمال التشطيبات من دهانات وأرضيات وأبواب وشبابيك، وتوريد مواد التغليف والمستهلكات التشغيلية.", "en": "Finishing works including paint, flooring, doors and windows, plus packaging and operating consumables." }
+    },
+    "why": {
+      "label": { "ar": "لماذا الخديوي", "en": "Why AL-KHEDIVI" },
+      "h2": { "ar": "تعامل واضح من أول اتصال", "en": "A clear way of working from the first call" },
+      "lead": { "ar": "مفيش وعود عامة. كل حاجة متفق عليها بتتكتب قبل ما نبدأ.", "en": "No vague promises. Everything agreed is written down before work starts." },
+      "w1_t": { "ar": "بيانات قانونية موثقة", "en": "Documented legal standing" },
+      "w1_d": { "ar": "سجل تجاري رقم 23719 وبطاقة ضريبية 916-415-774، متاحان للتحقق قبل التعاقد.", "en": "Commercial register 23719 and tax registration 916-415-774, both available for verification before contracting." },
+      "w2_t": { "ar": "عرض سعر مكتوب قبل التنفيذ", "en": "A written quotation first" },
+      "w2_d": { "ar": "بنود وكميات محددة في عرض السعر، بدون إضافات غير متفق عليها.", "en": "Fixed items and quantities in the quotation, with no unagreed additions." },
+      "w3_t": { "ar": "توريد بالمواصفات المتفق عليها", "en": "Supplied to the agreed specification" },
+      "w3_d": { "ar": "المواد تُورَّد بالمواصفات والكميات المحددة، وتُراجع عند الاستلام.", "en": "Materials arrive to the stated specification and quantity, and are checked on receipt." },
+      "w4_t": { "ar": "مسؤول واحد للمشروع", "en": "One person on the project" },
+      "w4_d": { "ar": "تتواصل مع مسؤول واحد من أول الطلب حتى التسليم، بدل عدة أطراف.", "en": "You deal with one contact from request to handover instead of several parties." }
+    },
+    "process": {
+      "label": { "ar": "طريقة العمل", "en": "How it works" },
+      "h2": { "ar": "أربع خطوات من الطلب إلى التسليم", "en": "Four steps from request to handover" },
+      "lead": { "ar": "بنمشي على نفس الترتيب في كل طلب، سواء كان مشروع أو توريد.", "en": "Every request follows the same order, whether it is a project or a supply order." },
+      "s1_t": { "ar": "الطلب والزيارة", "en": "Request and site visit" },
+      "s1_d": { "ar": "تشرح المطلوب، ونحدد زيارة للموقع أو مراجعة للكميات.", "en": "You describe what is needed; we arrange a site visit or review the quantities." },
+      "s2_t": { "ar": "عرض السعر", "en": "Quotation" },
+      "s2_d": { "ar": "نرسل عرض سعر مكتوب بالبنود والكميات والمواعيد.", "en": "We send a written quotation with items, quantities and dates." },
+      "s3_t": { "ar": "التنفيذ والتوريد", "en": "Execution and supply" },
+      "s3_d": { "ar": "نبدأ بعد الاتفاق، مع متابعة دورية لما يتم.", "en": "Work starts after agreement, with regular follow-up on progress." },
+      "s4_t": { "ar": "التسليم والمراجعة", "en": "Handover and review" },
+      "s4_d": { "ar": "تسليم مع مراجعة نهائية لما تم تنفيذه أو توريده.", "en": "Handover with a final review of what was executed or supplied." }
+    },
+    "projects": {
+      "label": { "ar": "مشاريعنا", "en": "Projects" },
+      "h2": { "ar": "نعرض أعمال الشركة فقط", "en": "We only show our own work" },
+      "lead": { "ar": "القسم ده مخصص لمشاريع الشركة. الصور والأسماء تُنشر بعد موافقة العميل، ومش بنعرض أعمال مش بتاعتنا.", "en": "This section is reserved for the company's own projects. Photos and names go up once the client agrees, and we do not show work that is not ours." },
+      "btn": { "ar": "شوف قسم المشاريع", "en": "See the projects section" }
+    },
+    "cta": {
+      "h2": { "ar": "عندك مشروع أو طلب توريد؟", "en": "Have a project or a supply request?" },
+      "p": { "ar": "ابعت التفاصيل على واتساب أو اطلب عرض سعر، وهنرد عليك.", "en": "Send the details on WhatsApp or request a quote, and we will get back to you." }
+    }
+  },
+  "services": {
+    "hero": {
+      "h1": { "ar": "خدماتنا", "en": "Our services" },
+      "lead": { "ar": "مقاولات وتوريدات في نطاق نشاط الشركة المسجل: تشييد المباني (كود النشاط 4100) والتوريدات العمومية.", "en": "Contracting and supplies within the company's registered activity: building construction (activity code 4100) and general supplies." }
+    },
+    "b1_t": { "ar": "المقاولات وتشييد المباني", "en": "Contracting and building construction" },
+    "b1_d": { "ar": "تنفيذ أعمال المباني للمشروعات السكنية والتجارية والإدارية، من تجهيز الموقع حتى التسليم.", "en": "Building works for residential, commercial and administrative projects, from site preparation to handover." },
+    "b1_l": {
+      "ar": ["أعمال خرسانية للمباني والهياكل", "أعمال المباني واللياسة والمحارة", "أعمال الترميم والتدعيم للمباني القائمة", "أعمال العزل وحماية الأسطح", "تنسيق الموقع والتسليم النهائي"],
+      "en": ["Concrete works for buildings and structures", "Masonry, plastering and rendering", "Repair and strengthening of existing buildings", "Waterproofing and surface protection", "Site coordination and final handover"]
+    },
+    "b2_t": { "ar": "التوريدات العمومية", "en": "General supplies" },
+    "b2_d": { "ar": "توريد للمشروعات والمواقع بكميات ومواعيد متفق عليها، مع مراجعة المواصفات عند الاستلام.", "en": "Supplying projects and sites in agreed quantities and dates, with specifications checked on receipt." },
+    "b2_l": {
+      "ar": ["مواد بناء: أسمنت، حديد تسليح، ركام، طوب وبلوك", "أعمال سباكة: مواسير، محابس، وصلات", "أعمال كهرباء: كابلات، لوحات، مفاتيح وإضاءة", "تشطيبات: دهانات، سيراميك وأرضيات، أبواب وشبابيك", "مستهلكات وتغليف: مواد تغليف ومهمات تشغيل"],
+      "en": ["Building materials: cement, reinforcement steel, aggregate, brick and block", "Plumbing: pipes, valves, fittings", "Electrical: cables, panels, switches and lighting", "Finishing: paint, tiles and flooring, doors and windows", "Consumables and packaging: packing materials and operating supplies"]
+    },
+    "b3_t": { "ar": "الأعمال الكهروميكانيكية", "en": "Electromechanical works" },
+    "b3_d": { "ar": "توريد وتركيب أعمال السباكة والكهرباء والصرف داخل المشروع.", "en": "Supply and installation of plumbing, drainage and electrical works within the project." },
+    "b3_l": {
+      "ar": ["تركيب مواسير ووصلات السباكة والصرف", "تركيب لوحات وكابلات الكهرباء", "تأسيس النقاط الكهربائية والصحية قبل التشطيب", "التنفيذ حسب جداول الكميات والمواصفات"],
+      "en": ["Installation of plumbing and drainage pipes and fittings", "Installation of electrical panels and cables", "First-fix electrical and plumbing points before finishing", "Execution against bills of quantities and specifications"]
+    },
+    "b4_t": { "ar": "التشطيبات", "en": "Finishing works" },
+    "b4_d": { "ar": "أعمال التشطيبات النهائية للمباني، وتوريد مستلزماتها.", "en": "Final finishing works for buildings, and supplying what they need." },
+    "b4_l": {
+      "ar": ["دهانات داخلية وخارجية", "أرضيات وسيراميك", "أبواب وشبابيك", "أعمال النجارة والحدادة المرتبطة بالتشطيب"],
+      "en": ["Interior and exterior paint", "Flooring and tiles", "Doors and windows", "Carpentry and metalwork related to finishing"]
+    },
+    "scope_note": { "ar": "كل بند من البنود دي بيتحدد بالكميات والمواصفات في عرض السعر قبل البدء.", "en": "Every item above is fixed by quantity and specification in the quotation before work begins." }
+  },
+  "projects": {
+    "hero": {
+      "h1": { "ar": "مشاريعنا", "en": "Our projects" },
+      "lead": { "ar": "المكان ده مخصص لمشاريع الشركة. لحد ما نوصل صور الأعمال، بنسيب مكان واضح لكل مشروع بدل ما نحط صور مش بتاعتنا.", "en": "This space is reserved for the company's own projects. Until the work photos arrive, each project keeps a clear placeholder instead of a picture that is not ours." }
+    },
+    "note_title": { "ar": "قبل النشر", "en": "Before publishing" },
+    "note_body": { "ar": "صور المشروعات وأسماء العملاء تُنشر بعد موافقة العميل. مفيش صور من مواقع أخرى أو مشاريع ليست من تنفيذ الشركة.", "en": "Project photos and client names go up only after the client agrees. No photos from other sites, and no projects the company did not carry out." },
+    "ph_tag": { "ar": "مكان مخصص", "en": "Placeholder" },
+    "ph1_t": { "ar": "مشروع ١", "en": "Project 1" },
+    "ph1_d": { "ar": "بانتظار صورة المشروع وبياناته: النوع، الموقع، ونطاق الأعمال.", "en": "Waiting for the project photo and details: type, location and scope of work." },
+    "ph2_t": { "ar": "مشروع ٢", "en": "Project 2" },
+    "ph2_d": { "ar": "بانتظار صورة المشروع وبياناته: النوع، الموقع، ونطاق الأعمال.", "en": "Waiting for the project photo and details: type, location and scope of work." },
+    "ph3_t": { "ar": "مشروع ٣", "en": "Project 3" },
+    "ph3_d": { "ar": "بانتظار صورة المشروع وبياناته: النوع، الموقع، ونطاق الأعمال.", "en": "Waiting for the project photo and details: type, location and scope of work." },
+    "how_label": { "ar": "إضافة مشروع", "en": "Adding a project" },
+    "how_h2": { "ar": "إزاي نضيف مشروعك على الموقع", "en": "How a project gets added" },
+    "how1_t": { "ar": "صور", "en": "Photos" },
+    "how1_d": { "ar": "صور للمشروع أثناء التنفيذ وبعد التسليم.", "en": "Photos of the project during the work and after handover." },
+    "how2_t": { "ar": "وصف مختصر", "en": "Short description" },
+    "how2_d": { "ar": "نوع المشروع، الموقع، ونطاق الأعمال المنفذة.", "en": "Project type, location and the scope of work carried out." },
+    "how3_t": { "ar": "الاسم والموافقة", "en": "Name and consent" },
+    "how3_d": { "ar": "اسم العميل يُنشر فقط بعد موافقته.", "en": "The client name is published only with their agreement." }
+  },
+  "about": {
+    "hero": {
+      "h1": { "ar": "عن الشركة", "en": "About the company" },
+      "lead": { "ar": "بيانات الشركة الرسمية، ونطاق عملها، ومقرها في مرسي مطروح.", "en": "The company's official details, its scope of work and its base in Marsa Matruh." }
+    },
+    "p1": { "ar": "الخديوي للمقاولات والتوريدات العمومية شركة توصية بسيطة، مقرها مرسي مطروح، وتعمل في نطاق نشاط تشييد المباني (كود النشاط 4100) إلى جانب التوريدات العمومية.", "en": "AL-KHEDIVI General Supplies & Contracting is a simple limited partnership based in Marsa Matruh, working within building construction (activity code 4100) alongside general supplies." },
+    "p2": { "ar": "نعمل على مشروعات المباني وتوريد المواد والمستلزمات، ويقوم التعامل على عرض سعر مكتوب ومواصفات متفق عليها قبل التنفيذ.", "en": "We work on building projects and on supplying materials and consumables, with every engagement set out in a written quotation and agreed specifications before work starts." },
+    "facts_label": { "ar": "البيانات الرسمية", "en": "Official details" },
+    "facts_h2": { "ar": "بيانات الشركة كما هي في أوراقها الرسمية", "en": "The company's details as they appear on its official documents" },
+    "f_name": { "ar": "الاسم التجاري", "en": "Trade name" },
+    "f_name_v": { "ar": "الخديوي للمقاولات والتوريدات العمومية", "en": "AL-KHEDIVI General Supplies & Contracting" },
+    "f_legal": { "ar": "الشكل القانوني", "en": "Legal form" },
+    "f_legal_v": { "ar": "شركة توصية بسيطة", "en": "Simple limited partnership" },
+    "f_cr": { "ar": "رقم السجل التجاري", "en": "Commercial register no." },
+    "f_cr_v": { "ar": "23719", "en": "23719" },
+    "f_tax": { "ar": "رقم التسجيل الضريبي", "en": "Tax registration no." },
+    "f_tax_v": { "ar": "916-415-774", "en": "916-415-774" },
+    "f_act": { "ar": "النشاط", "en": "Activity" },
+    "f_act_v": { "ar": "تشييد المباني (كود 4100) والتوريدات العمومية", "en": "Building construction (code 4100) and general supplies" },
+    "f_addr": { "ar": "العنوان", "en": "Address" },
+    "f_addr_v": { "ar": "شارع سعد زغلول، بجوار مسجد عمرو بن العاص، مرسي مطروح", "en": "Saad Zaghloul Street, next to Amr Ibn Al-Aas Mosque, Marsa Matruh, Egypt" },
+    "f_phone": { "ar": "التليفون", "en": "Phone" },
+    "f_phone_v": { "ar": "+20109888170", "en": "+20109888170" },
+    "v_label": { "ar": "مبادئ العمل", "en": "How we work" },
+    "v_h2": { "ar": "ثلاث قواعد ثابتة في كل تعامل", "en": "Three rules that do not change" },
+    "v1_t": { "ar": "الوضوح في العرض", "en": "A clear quotation" },
+    "v1_d": { "ar": "البنود والكميات والمواعيد مكتوبة قبل البدء.", "en": "Items, quantities and dates are written down before work starts." },
+    "v2_t": { "ar": "الالتزام بالمواصفات", "en": "Sticking to the specification" },
+    "v2_d": { "ar": "التنفيذ والتوريد بنفس المواصفات المتفق عليها، بدون استبدال.", "en": "Work and supply match the agreed specification, with no substitutions." },
+    "v3_t": { "ar": "مسؤول واحد", "en": "One point of contact" },
+    "v3_d": { "ar": "مسؤول واحد يتابع الطلب من أوله لآخره.", "en": "One person follows the request from start to finish." }
+  },
+  "contact": {
+    "hero": {
+      "h1": { "ar": "تواصل معنا", "en": "Contact us" },
+      "lead": { "ar": "اتصل أو ابعت على واتساب، أو ابعت تفاصيل المشروع في الفورم وهيوصلك رد.", "en": "Call or message on WhatsApp, or send the project details in the form and we will reply." }
+    },
+    "c_phone": { "ar": "تليفون", "en": "Phone" },
+    "c_wa": { "ar": "واتساب", "en": "WhatsApp" },
+    "c_addr": { "ar": "العنوان", "en": "Address" },
+    "c_wa_v": { "ar": "ابعت رسالة على واتساب", "en": "Send a WhatsApp message" },
+    "map_label": { "ar": "الموقع على الخريطة", "en": "Find us on the map" },
+    "form_label": { "ar": "طلب عرض سعر", "en": "Request a quote" },
+    "form_h2": { "ar": "ابعت تفاصيل مشروعك", "en": "Send your project details" },
+    "form_p": { "ar": "اكتب البيانات، والزر هيجهّز لك رسالة واتساب فيها كل التفاصيل جاهزة للإرسال.", "en": "Fill in the fields; the button prepares a WhatsApp message with all the details ready to send." },
+    "fld_name": { "ar": "الاسم", "en": "Name" },
+    "fld_name_ph": { "ar": "اسمك", "en": "Your name" },
+    "fld_phone": { "ar": "رقم الموبايل", "en": "Mobile number" },
+    "fld_phone_ph": { "ar": "01xxxxxxxxx", "en": "01xxxxxxxxx" },
+    "fld_type": { "ar": "نوع الطلب", "en": "Type of request" },
+    "opt1": { "ar": "مقاولات وتشييد", "en": "Contracting and construction" },
+    "opt2": { "ar": "توريدات عمومية", "en": "General supplies" },
+    "opt3": { "ar": "أعمال كهروميكانيكية", "en": "Electromechanical works" },
+    "opt4": { "ar": "تشطيبات", "en": "Finishing works" },
+    "opt5": { "ar": "استفسار آخر", "en": "Other enquiry" },
+    "fld_details": { "ar": "تفاصيل الطلب", "en": "Request details" },
+    "fld_details_ph": { "ar": "اكتب نوع العمل، الموقع، والكميات أو المساحة إن وجدت.", "en": "Describe the work, the location, and the quantities or area if known." },
+    "form_submit": { "ar": "ابعت على واتساب", "en": "Send on WhatsApp" },
+    "form_note": { "ar": "الزر بيفتح واتساب برسالة جاهزة فيها البيانات اللي كتبتها. بياناتك مش بتتحفظ على الموقع.", "en": "The button opens WhatsApp with a prepared message containing what you typed. Nothing is stored on this site." },
+    "form_alt": { "ar": "أو اتصل مباشرة", "en": "Or call directly" },
+    "form_intro": { "ar": "طلب عرض سعر من الموقع", "en": "Quote request from the website" },
+    "fld_name_tag": { "ar": "الاسم", "en": "Name" },
+    "fld_phone_tag": { "ar": "الموبايل", "en": "Mobile" },
+    "fld_type_tag": { "ar": "نوع الطلب", "en": "Request type" },
+    "fld_details_tag": { "ar": "التفاصيل", "en": "Details" }
+  }
+}
