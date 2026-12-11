@@ -3,183 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مشاريعنا | الخديوي للمقاولات والتوريدات العمومية</title>
-<meta name="description" content="قسم مخصص لمشاريع الشركة. الصور والأسماء تُنشر بعد موافقة العميل.">
-<meta name="theme-color" content="#083A60">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="favicon.svg">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="الخديوي للمقاولات والتوريدات العمومية">
-<meta property="og:title" content="مشاريعنا | الخديوي للمقاولات والتوريدات العمومية">
-<meta property="og:description" content="قسم مخصص لمشاريع الشركة. الصور والأسماء تُنشر بعد موافقة العميل.">
-<meta property="og:image" content="og.svg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
-
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<script>document.documentElement.classList.add('js');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "name": "AL-KHEDIVI General Supplies & Contracting", "alternateName": "الخديوي للمقاولات والتوريدات العمومية", "telephone": "+20109888170", "address": {"@type": "PostalAddress", "streetAddress": "Saad Zaghloul Street, next to Amr Ibn Al-Aas Mosque", "addressLocality": "Marsa Matruh", "addressCountry": "EG"}, "areaServed": "Marsa Matruh", "description": "Building construction and general supplies."}</script>
+<meta name="robots" content="noindex">
+<title>الخديوي للمقاولات والتوريدات العمومية</title>
+<link rel="canonical" href="https://melsofany.github.io/alkhedivi-site/">
+<link rel="icon" type="image/svg+xml" href="https://melsofany.github.io/alkhedivi-site/favicon.svg">
+<meta http-equiv="refresh" content="0; url=https://melsofany.github.io/alkhedivi-site/">
+<script>
+(function () {
+  var base = 'https://melsofany.github.io/alkhedivi-site/';
+  var map = {
+    'index.html': '',
+    'services.html': 'services.html',
+    'capabilities.html': 'capabilities.html',
+    'about.html': 'about.html',
+    'contact.html': 'contact.html',
+    'suppliers.html': 'suppliers.html',
+    'projects.html': 'capabilities.html'
+  };
+  var file = (location.pathname.split('/').pop() || 'index.html');
+  var target = map.hasOwnProperty(file) ? map[file] : '';
+  location.replace(base + target + location.search + location.hash);
+})();
+</script>
 </head>
 <body>
-<a class="skip" href="#main" data-t="ui.nav_home">الرئيسية</a>
-<header class="site-header" id="siteHeader">
-  <div class="wrap header-in">
-    <a class="brand" href="index.html" aria-label="الخديوي للمقاولات والتوريدات العمومية">
-      <img src="logo-mark.svg" width="52" height="31" alt="الخديوي">
-      <span class="brand-txt">
-        <span class="brand-ar" data-t="brand.name_ar">الخديوي للمقاولات والتوريدات العمومية</span>
-        <span class="brand-short" data-t="brand.short_ar">الخديوي</span>
-        <span class="brand-en">AL-KHEDIVI General Supplies & Contracting</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="main">
-      <a href="index.html" data-t="ui.nav_home">الرئيسية</a>
-      <a href="services.html" data-t="ui.nav_services">خدماتنا</a>
-      <a href="projects.html" aria-current="page" data-t="ui.nav_projects">مشاريعنا</a>
-      <a href="about.html" data-t="ui.nav_about">عن الشركة</a>
-      <a href="contact.html" data-t="ui.nav_contact">تواصل معنا</a>
-    </nav>
-    <div class="header-actions">
-      <button class="lang-btn" type="button" id="langBtn" aria-label="Switch language"><span data-t="ui.lang_btn">EN</span></button>
-      <a class="btn btn-primary btn-sm header-cta" href="contact.html" data-t="ui.cta_quote">اطلب عرض سعر</a>
-      <button class="burger" type="button" id="burger" aria-label="القائمة" aria-expanded="false"><span></span></button>
-    </div>
-  </div>
-</header>
-<div class="drawer" id="drawer" aria-hidden="true">
-  <div class="drawer-top">
-    <a class="brand" href="index.html">
-      <img src="logo-mark.svg" width="46" height="28" alt="">
-      <span class="brand-txt"><span class="brand-ar" data-t="brand.name_ar">الخديوي للمقاولات والتوريدات العمومية</span></span>
-    </a>
-    <button class="drawer-close" type="button" id="drawerClose" aria-label="إغلاق">&times;</button>
-  </div>
-  <nav aria-label="mobile">
-    <a href="index.html" data-t="ui.nav_home">الرئيسية</a>
-        <a href="services.html" data-t="ui.nav_services">خدماتنا</a>
-        <a href="projects.html" aria-current="page" data-t="ui.nav_projects">مشاريعنا</a>
-        <a href="about.html" data-t="ui.nav_about">عن الشركة</a>
-        <a href="contact.html" data-t="ui.nav_contact">تواصل معنا</a>
-  </nav>
-  <a class="btn btn-primary" href="contact.html" data-t="ui.cta_quote">اطلب عرض سعر</a>
-  <div class="drawer-foot">
-    <a href="tel:+20109888170" dir="ltr">+20 109 888 170</a>
-  </div>
-</div>
-<main id="main">
-<section class="page-hero">
-  <div class="wrap">
-    <div class="crumbs"><a href="index.html" data-t="ui.home_link">الرئيسية</a><span>/</span><span data-t="ui.nav_projects">مشاريعنا</span></div>
-    <h1 data-t="projects.hero.h1">مشاريعنا</h1>
-    <p data-t="projects.hero.lead">المكان ده مخصص لمشاريع الشركة. لحد ما نوصل صور الأعمال، بنسيب مكان واضح لكل مشروع بدل ما نحط صور مش بتاعتنا.</p>
-  </div>
-</section>
-<section class="section">
-  <div class="wrap">
-    <div class="card" style="border-inline-start:4px solid var(--orange);margin-bottom:26px">
-      <h3 data-t="projects.note_title">قبل النشر</h3>
-      <p data-t="projects.note_body">صور المشروعات وأسماء العملاء تُنشر بعد موافقة العميل. مفيش صور من مواقع أخرى أو مشاريع ليست من تنفيذ الشركة.</p>
-    </div>
-    <div class="grid three">
-      <article class="ph-card rv">
-        <div class="ph-media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-9 9"/></svg></div>
-        <span class="tag" data-t="projects.ph_tag">مكان مخصص</span>
-        <h3 data-t="projects.ph1_t">مشروع ١</h3>
-        <p data-t="projects.ph1_d">بانتظار صورة المشروع وبياناته: النوع، الموقع، ونطاق الأعمال.</p>
-      </article><article class="ph-card rv">
-        <div class="ph-media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-9 9"/></svg></div>
-        <span class="tag" data-t="projects.ph_tag">مكان مخصص</span>
-        <h3 data-t="projects.ph2_t">مشروع ٢</h3>
-        <p data-t="projects.ph2_d">بانتظار صورة المشروع وبياناته: النوع، الموقع، ونطاق الأعمال.</p>
-      </article><article class="ph-card rv">
-        <div class="ph-media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-9 9"/></svg></div>
-        <span class="tag" data-t="projects.ph_tag">مكان مخصص</span>
-        <h3 data-t="projects.ph3_t">مشروع ٣</h3>
-        <p data-t="projects.ph3_d">بانتظار صورة المشروع وبياناته: النوع، الموقع، ونطاق الأعمال.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section sand">
-  <div class="wrap">
-    <div class="sec-head">
-    <span class="sec-label" data-t="projects.how_label">إضافة مشروع</span>
-    <h2 data-t="projects.how_h2">إزاي نضيف مشروعك على الموقع</h2>
-    
-  </div>
-    <div class="steps">
-      <div class="step rv"><h3 data-t="projects.how1_t">صور</h3><p data-t="projects.how1_d">صور للمشروع أثناء التنفيذ وبعد التسليم.</p></div><div class="step rv"><h3 data-t="projects.how2_t">وصف مختصر</h3><p data-t="projects.how2_d">نوع المشروع، الموقع، ونطاق الأعمال المنفذة.</p></div><div class="step rv"><h3 data-t="projects.how3_t">الاسم والموافقة</h3><p data-t="projects.how3_d">اسم العميل يُنشر فقط بعد موافقته.</p></div>
-    </div>
-  </div>
-</section>
-<section class="section">
-  <div class="wrap">
-    <div class="cta-band">
-      <h2 data-t="home.cta.h2">عندك مشروع أو طلب توريد؟</h2>
-      <p data-t="home.cta.p">ابعت التفاصيل على واتساب أو اطلب عرض سعر، وهنرد عليك.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="https://wa.me/20109888170" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.1s-.8 1-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.6 4.1 2.3.9 2.7.8 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.2-.6-.3z"/><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-t="ui.cta_whatsapp">تواصل على واتساب</span></a>
-        <a class="btn btn-ghost" href="contact.html" data-t="ui.cta_quote">اطلب عرض سعر</a>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-brand">
-          <img src="logo-mark-white.svg" width="52" height="31" alt="">
-          <div>
-            <strong data-t="brand.name_ar">الخديوي للمقاولات والتوريدات العمومية</strong>
-            <small>AL-KHEDIVI General Supplies & Contracting</small>
-          </div>
-        </div>
-        <p data-t="brand.tagline_ar">مقاولات وتوريدات عمومية — <span data-t="brand.city_ar">مرسي مطروح</span></p>
-      </div>
-      <div>
-        <h4 data-t="ui.quick_links">روابط سريعة</h4>
-        <div class="footer-links">
-          <a href="index.html" data-t="ui.nav_home">الرئيسية</a>
-          <a href="services.html" data-t="ui.nav_services">خدماتنا</a>
-          <a href="projects.html" data-t="ui.nav_projects">مشاريعنا</a>
-          <a href="about.html" data-t="ui.nav_about">عن الشركة</a>
-          <a href="contact.html" data-t="ui.nav_contact">تواصل معنا</a>
-        </div>
-      </div>
-      <div>
-        <h4 data-t="ui.legal">بيانات قانونية</h4>
-        <div class="footer-links legal-inline">
-          <span><span data-t="ui.cr_short">س.ت</span> 23719</span>
-          <span dir="ltr">916-415-774</span>
-          <span data-t="brand.legal_form_ar">شركة توصية بسيطة</span>
-        </div>
-      </div>
-      <div>
-        <h4 data-t="ui.contact_us">بيانات التواصل</h4>
-        <div class="footer-links">
-          <a href="tel:+20109888170" dir="ltr">+20 109 888 170</a>
-          <a href="https://wa.me/20109888170" target="_blank" rel="noopener">WhatsApp</a>
-          <span data-t="brand.address_ar">شارع سعد زغلول، بجوار مسجد عمرو بن العاص، مرسي مطروح</span>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 <span data-t="brand.name_ar">الخديوي للمقاولات والتوريدات العمومية</span> — <span data-t="ui.rights">جميع الحقوق محفوظة</span></span>
-      <span class="legal-inline"><span dir="ltr">CR 23719</span><span dir="ltr">Tax 916-415-774</span></span>
-    </div>
-  </div>
-</footer>
-<a class="wa-float" href="https://wa.me/20109888170" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.1s-.8 1-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.6 4.1 2.3.9 2.7.8 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.2-.6-.3z"/><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
-<script src="site.js" defer></script>
+<p style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:24px;line-height:1.6">
+انتقل الموقع إلى عنوان جديد: <a href="https://melsofany.github.io/alkhedivi-site/">melsofany.github.io/alkhedivi-site</a><br>
+The site has moved to <a href="https://melsofany.github.io/alkhedivi-site/">melsofany.github.io/alkhedivi-site</a>.
+</p>
 </body>
 </html>
